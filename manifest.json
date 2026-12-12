@@ -13,6 +13,6 @@
     { "slug": "archive", "label": "Archive", "url": "https://delacrixmorgan.github.io/reformati-www/" },
     { "slug": "manifest", "label": "Manifest", "url": "https://delacrixmorgan.github.io/manifest-www/" },
     { "slug": "reformati", "label": "Reformati", "url": "https://delacrixmorgan.github.io/reformati-www/" },
-    { "slug": "voltariff", "label": "Reformati", "url": "https://delacrixmorgan.github.io/voltariff-www/" }
+    { "slug": "voltariff", "label": "Voltariff", "url": "https://delacrixmorgan.github.io/voltariff-www/" }
   ]
 }
