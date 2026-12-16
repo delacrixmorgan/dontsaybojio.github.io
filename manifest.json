@@ -8,6 +8,7 @@
     "bluesky_handle": "dontsaybojio.com"
   },
   "redirects": [
+    { "slug": "kingscup", "label": "King's Cup", "url": "https://delacrixmorgan.github.io/kingscup-kmp/" },
     { "slug": "whoadunit", "label": "Whoadunit", "url": "https://delacrixmorgan.github.io/whoadunit.github.io/" },
     { "slug": "birthdays", "label": "Birthdays", "url": "https://delacrixmorgan.github.io/birthdays.github.io/" },
     { "slug": "archive", "label": "Archive", "url": "https://delacrixmorgan.github.io/reformati-www/" },
